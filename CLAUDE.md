@@ -2,7 +2,7 @@
 
 Static marketing / support site for the BookIt iOS app (source: `../bookit`).
 To be published as GitHub repo **BookIt-Website** with GitHub Pages →
-https://azbarks.github.io/BookIt-Website — `../app_web/apps.html` links to `help.html`,
+https://azbarks.github.io/BookIt-Website — `../app_web/index.html` links to `help.html`,
 so keep that repo name and `help.html` filename.
 Same structure as the GrillIt (`../grillIt_website`), PrayIt (`../prayer_website`) and
 RememberIt sites — plain HTML + one shared `style.css`, no build step, no JavaScript.
